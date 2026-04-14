@@ -1,0 +1,18 @@
+# ================= BACKEND =================
+backend/target/
+backend/*.log
+
+# ================= FRONTEND =================
+frontend/node_modules/
+frontend/build/
+
+# ================= ENV FILES =================
+.env
+*.env
+
+# ================= IDE =================
+.vscode/
+.idea/
+
+# ================= OS =================
+.DS_Store
